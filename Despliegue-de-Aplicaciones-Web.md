@@ -1,0 +1,15 @@
+<a href="https://aws.amazon.com/es/" target="_blank"><img src="https://drive.google.com/file/d/1CZoPsqX7cRgNJwAJ5gP02QZxuLMI90f4/view?usp=sharing" width="100" height="100" alt = "Enlace a AWS" /></a>
+
+Para la superación del módulo de Despiegues el estudiante deberá realizar los siguientes apartados:
+
+### Desplegar la aplicación en la nube
+
+La aplicación web deberá ser accesible desde internet, es decir, no podrá estar desplegada en maquinas locales
+
+### Asignar un dominio
+
+Se deberá asignar un dominio a la aplicación web para poder acceder a ella desde internet.
+
+### Opcional
+
+Se valorará positivamente que el SGBD utilizado por la aplicación web este alojado en una maquina distinta a la máquina donde este desplegada la aplicación web.
