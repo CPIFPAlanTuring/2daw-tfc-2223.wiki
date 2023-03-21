@@ -4,15 +4,18 @@
 ## Visto en clase
 
 En el apartado de JavaScript, concretamente su version EcmaScript 6, hemos visto cosas interesantes, tales como:
-- Separación del código .js de .html
+
+-Separación del código .js de .html
 - Tratamiento de eventos
-- Funciones arrow
+- Funciones anónimas y arrow
+- El DOM (createElement, appendChild, etc...)
 - Drag and drop
-- Almacenamiento con cookies y aún mejor con Local/StorageSession
-- SlideShow
-- Trabajo con ficheros y BBDD en el lado del servidor
-- Peticiones asincronas a la BBDD con Ajax
-- JQuery para facilitar el código,  y no menos importante
+- Clases y Módulos (modularización del código)
+- Almacenamiento local con: cookies, Local/StorageSession, indexedDB
+- Animación (setInterval)
+- Trabajo con BBDD en el lado del servidor
+- Peticiones asíncronas a la BBDD con Ajax
+- JQuery con Ajax para simplificar el código
 - Representación gráfica con la librería Chart.js
 
 ###  Requerimientos mínimos:
