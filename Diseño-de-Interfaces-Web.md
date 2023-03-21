@@ -37,3 +37,5 @@ Crear un prototipo en Figma con las siguientes características:
 * Se podrán utilizar las librerias Chartjs, D3.js, koolChart, Snap.svg o cualquier para incluir gráficas, animaciones, galería de imágenes  para canvas o SVG. 
 
 ## Img Vectorial
+
+- Utilizar un software tipo inkscape para crear el logo vectorial al cual se le podrá aplicar alguna animación con Snap.svg o anime.js para cubrir el punto anterior.
